@@ -26,7 +26,7 @@ import com.spring.services.MehfilResturantService;
 
 @RestController()
 
-@RequestMapping("/mehfil/api")
+@RequestMapping("/mehfil")
 
 public class MehfilResturantController {
 	
